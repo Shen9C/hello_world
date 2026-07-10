@@ -1,0 +1,38 @@
+[package]
+name = "comprehensive-rust-practice"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+
+[[bin]]
+name = "day1-morning"
+path = "src/day1/morning/main.rs"
+
+[[bin]]
+name = "day1-afternoon"
+path = "src/day1/afternoon/main.rs"
+
+[[bin]]
+name = "day2-morning"
+path = "src/day2/morning/main.rs"
+
+[[bin]]
+name = "day2-afternoon"
+path = "src/day2/afternoon/main.rs"
+
+[[bin]]
+name = "day3-morning"
+path = "src/day3/morning/main.rs"
+
+[[bin]]
+name = "day3-afternoon"
+path = "src/day3/afternoon/main.rs"
+
+[[bin]]
+name = "day4-morning"
+path = "src/day4/morning/main.rs"
+
+[[bin]]
+name = "day4-afternoon"
+path = "src/day4/afternoon/main.rs"
