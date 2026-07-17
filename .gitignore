@@ -1,6 +1,26 @@
-__pycache__/
-*.pyc
-.pytest_cache/
-.ruff_cache/
-venv/
-.env
+# Rust
+/target/
+**/*.rs.bk
+Cargo.lock
+src/idiomatic/*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Windows
+Thumbs.db
+desktop.ini
+*.lnk
+
+# macOS
+.DS_Store
+
+# Linux
+*~
+
+# Editor
+*.iml

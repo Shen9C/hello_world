@@ -36,16 +36,40 @@ src/
 │       ├── main.rs
 │       ├── borrowing.rs
 │       └── lifetimes.rs
-└── day4/
-    ├── morning/
-    │   ├── main.rs
-    │   ├── iterators.rs
-    │   ├── modules.rs
-    │   └── testing.rs
-    └── afternoon/
-        ├── main.rs
-        ├── error_handling.rs
-        └── unsafe_rust.rs
+├── day4/
+│   ├── morning/
+│   │   ├── main.rs
+│   │   ├── iterators.rs
+│   │   ├── modules.rs
+│   │   └── testing.rs
+│   └── afternoon/
+│       ├── main.rs
+│       ├── error_handling.rs
+│       └── unsafe_rust.rs
+├── concurrency/
+│   ├── morning/
+│   │   ├── main.rs
+│   │   ├── threads.rs
+│   │   ├── channels.rs
+│   │   ├── send_sync.rs
+│   │   └── shared_state.rs
+│   └── afternoon/
+│       ├── main.rs
+│       ├── async_basics.rs
+│       ├── async_control_flow.rs
+│       └── async_pitfalls.rs
+├── idiomatic/
+│   ├── main.rs
+│   ├── api_design.rs
+│   ├── type_system.rs
+│   └── polymorphism.rs
+└── unsafe_deep/
+    ├── main.rs
+    ├── intro.rs
+    ├── preconditions.rs
+    ├── memory.rs
+    ├── pinning.rs
+    └── ffi.rs
 ```
 
 ## 课程大纲
@@ -65,6 +89,10 @@ src/
 ### Day 4 - 高级主题
 - **上午**: 迭代器、模块、测试
 - **下午**: 错误处理、不安全 Rust
+
+### Day 5 - 并发编程（进阶专题）
+- **上午**: 线程、通道、Send & Sync、共享状态
+- **下午**: Async 基础、Async 控制流、Async 陷阱
 
 ## 运行方式
 
@@ -92,6 +120,18 @@ cargo run --bin day4-morning
 
 # 运行第四下午的练习
 cargo run --bin day4-afternoon
+
+# 运行并发课程上午的练习
+cargo run --bin concurrency-morning
+
+# 运行并发课程下午的练习
+cargo run --bin concurrency-afternoon
+
+# 运行惯用 Rust 练习
+cargo run --bin idiomatic
+
+# 运行 Unsafe 深入练习
+cargo run --bin unsafe-deep-dive
 
 # 运行所有测试
 cargo test

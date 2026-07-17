@@ -4,6 +4,7 @@ version = "0.1.0"
 edition = "2021"
 
 [dependencies]
+tokio = { version = "1", features = ["full"] }
 
 [[bin]]
 name = "day1-morning"
@@ -36,3 +37,19 @@ path = "src/day4/morning/main.rs"
 [[bin]]
 name = "day4-afternoon"
 path = "src/day4/afternoon/main.rs"
+
+[[bin]]
+name = "concurrency-morning"
+path = "src/concurrency/morning/main.rs"
+
+[[bin]]
+name = "concurrency-afternoon"
+path = "src/concurrency/afternoon/main.rs"
+
+[[bin]]
+name = "idiomatic"
+path = "src/idiomatic/main.rs"
+
+[[bin]]
+name = "unsafe-deep-dive"
+path = "src/unsafe_deep/main.rs"
